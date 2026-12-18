@@ -63,7 +63,7 @@
         <a href="#experience"  class="nav-link" data-es="Experiencia" data-en="Experience">Experiencia</a>
         <a href="#skills"      class="nav-link" data-es="Competencias" data-en="Skills">Competencias</a>
         <a href="#projects"    class="nav-link" data-es="Proyectos"   data-en="Projects">Proyectos</a>
-        <a href="#lab"         class="nav-link" data-es="Laboratorio" data-en="Lab">Laboratorio</a>
+        <a href="#lab"         class="nav-link" data-es="Laboratorios" data-en="Labs">Laboratorios</a>
         <a href="#contact"     class="nav-link" data-es="Contacto"    data-en="Contact">Contacto</a>
         <div class="nav-mobile-extras">
           <div class="lang-switch" role="group" aria-label="Idioma / Language">
@@ -1134,130 +1134,61 @@
       </div>
     </section>
 
-    <!-- ============================= LABORATORIO ============================= -->
+    <!-- ============================= LABORATORIOS ============================= -->
     <section id="lab" class="section lab">
       <div class="container">
 
         <header class="section-head" data-reveal>
-          <span class="kicker mono">// 07 · LABORATORIO</span>
-          <h2>Current Lab Environment</h2>
-          <p class="section-sub" data-es="Arquitectura de mi laboratorio local: emulación de adversarios, segmentación de red, identidad corporativa y detección en un entorno aislado." data-en="My home lab architecture: adversary emulation, network segmentation, corporate identity and detection in an isolated environment.">Arquitectura de mi laboratorio local: emulación de adversarios, segmentación de red, identidad corporativa y detección en un entorno aislado.</p>
+          <span class="kicker mono">// 07 · LABORATORIOS</span>
+          <h2 data-es="Proyectos de laboratorio" data-en="Lab Projects">Proyectos de laboratorio</h2>
+          <p class="section-sub" data-es="Aquí presento distintos proyectos y laboratorios por separado; no forman una única topología conectada." data-en="This section presents separate projects and lab environments; they do not form one connected topology.">Aquí presento distintos proyectos y laboratorios por separado; no forman una única topología conectada.</p>
         </header>
 
-        <div class="lab-diagram" data-reveal>
-
-          <!-- Zona 1 · Adversario -->
-          <div class="lab-zone zone-adversary">
-            <div class="lab-zone-head">
-              <span class="lab-zone-id mono">ZONE 01</span>
-              <span class="lab-zone-name" data-es="Capa de Adversario" data-en="Adversary Layer">Capa de Adversario</span>
+        <div class="projects-grid lab-projects">
+          <article class="project-card" data-reveal>
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+              </span>
+              <span class="project-type mono" data-es="EMULACIÓN" data-en="EMULATION">EMULACIÓN</span>
             </div>
-            <div class="lab-nodes">
-              <div class="lab-node">
-                <span class="led led-green" aria-hidden="true"></span>
-                <div class="lab-node-body">
-                  <strong>Kali Linux</strong>
-                  <span class="mono" data-es="VM de ataque" data-en="Attack VM">VM de ataque</span>
-                </div>
-              </div>
-              <div class="lab-node">
-                <span class="led led-green" aria-hidden="true"></span>
-                <div class="lab-node-body">
-                  <strong>MITRE CALDERA</strong>
-                  <span class="mono" data-es="Emulación de adversarios" data-en="Adversary emulation">Emulación de adversarios</span>
-                </div>
-              </div>
+            <h3 data-es="Laboratorio de emulación con MITRE CALDERA" data-en="MITRE CALDERA Adversary Emulation Lab">Laboratorio de emulación con MITRE CALDERA</h3>
+            <p data-es="Entorno aislado para practicar emulación de adversarios basada en MITRE ATT&amp;CK, con Active Directory, Windows Server, Windows 11, Linux y agentes Sandcat." data-en="Isolated environment for MITRE ATT&amp;CK-based adversary emulation, with Active Directory, Windows Server, Windows 11, Linux and Sandcat agents.">Entorno aislado para practicar emulación de adversarios basada en MITRE ATT&amp;CK, con Active Directory, Windows Server, Windows 11, Linux y agentes Sandcat.</p>
+            <div class="project-tech">
+              <span>MITRE CALDERA</span><span>Active Directory</span><span>Windows Server</span><span>Sandcat</span>
             </div>
-          </div>
+          </article>
 
-          <div class="lab-connector" aria-hidden="true"><span class="lab-pulse"></span></div>
-
-          <!-- Zona 2 · Red -->
-          <div class="lab-zone zone-network">
-            <div class="lab-zone-head">
-              <span class="lab-zone-id mono">ZONE 02</span>
-              <span class="lab-zone-name" data-es="Capa de Red" data-en="Network Layer">Capa de Red</span>
+          <article class="project-card" data-reveal>
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6"/></svg>
+              </span>
+              <span class="project-type mono">HONEYPOT</span>
             </div>
-            <div class="lab-nodes">
-              <div class="lab-node">
-                <span class="led led-green" aria-hidden="true"></span>
-                <div class="lab-node-body">
-                  <strong>pfSense</strong>
-                  <span class="mono">Firewall · VLAN · NAT</span>
-                </div>
-              </div>
+            <h3 data-es="Honeypot y segmentación de red" data-en="Honeypot &amp; Network Segmentation">Honeypot y segmentación de red</h3>
+            <p data-es="Laboratorio académico para observar actividad maliciosa en servicios aislados, dentro de una infraestructura simulada con VLAN, firewall y NAT." data-en="Academic lab for observing malicious activity against isolated services in a simulated infrastructure with VLANs, firewall policies and NAT.">Laboratorio académico para observar actividad maliciosa en servicios aislados, dentro de una infraestructura simulada con VLAN, firewall y NAT.</p>
+            <div class="project-tech">
+              <span>pfSense</span><span>Cowrie</span><span>Glastopf</span><span>Wazuh</span><span>Snort</span>
             </div>
-          </div>
+          </article>
 
-          <div class="lab-connector" aria-hidden="true"><span class="lab-pulse"></span></div>
-
-          <!-- Zona 3 · Identidad -->
-          <div class="lab-zone zone-identity">
-            <div class="lab-zone-head">
-              <span class="lab-zone-id mono">ZONE 03</span>
-              <span class="lab-zone-name" data-es="Capa de Identidad" data-en="Identity Layer">Capa de Identidad</span>
+          <article class="project-card" data-reveal>
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2"/></svg>
+              </span>
+              <span class="project-type mono" data-es="THREAT INTEL" data-en="THREAT INTEL">THREAT INTEL</span>
             </div>
-            <div class="lab-nodes">
-              <div class="lab-node">
-                <span class="led led-green" aria-hidden="true"></span>
-                <div class="lab-node-body">
-                  <strong>Windows Server</strong>
-                  <span class="mono">Domain Controller</span>
-                </div>
-              </div>
-              <div class="lab-node">
-                <span class="led led-green" aria-hidden="true"></span>
-                <div class="lab-node-body">
-                  <strong>Active Directory</strong>
-                  <span class="mono" data-es="Servicios de identidad" data-en="Identity services">Servicios de identidad</span>
-                </div>
-              </div>
-              <div class="lab-node">
-                <span class="led led-green" aria-hidden="true"></span>
-                <div class="lab-node-body">
-                  <strong>Windows 11</strong>
-                  <span class="mono">Endpoint</span>
-                </div>
-              </div>
+            <h3 data-es="Plataformas de inteligencia de amenazas" data-en="Threat Intelligence Platforms">Plataformas de inteligencia de amenazas</h3>
+            <p data-es="Prácticas de despliegue y exploración de plataformas para gestionar indicadores de compromiso, observables y fuentes de inteligencia de amenazas." data-en="Deployment and exploration of platforms for managing indicators of compromise, observables and threat intelligence sources.">Prácticas de despliegue y exploración de plataformas para gestionar indicadores de compromiso, observables y fuentes de inteligencia de amenazas.</p>
+            <div class="project-tech">
+              <span>MISP</span><span>OpenCTI</span><span>Docker</span><span>Kali Linux</span>
             </div>
-          </div>
-
-          <div class="lab-connector" aria-hidden="true"><span class="lab-pulse"></span></div>
-
-          <!-- Zona 4 · Detección -->
-          <div class="lab-zone zone-detection">
-            <div class="lab-zone-head">
-              <span class="lab-zone-id mono">ZONE 04</span>
-              <span class="lab-zone-name" data-es="Capa de Detección e Inteligencia" data-en="Detection &amp; Intelligence Layer">Capa de Detección e Inteligencia</span>
-            </div>
-            <div class="lab-nodes">
-              <div class="lab-node">
-                <span class="led led-green" aria-hidden="true"></span>
-                <div class="lab-node-body">
-                  <strong>Wazuh</strong>
-                  <span class="mono">SIEM</span>
-                </div>
-              </div>
-              <div class="lab-node">
-                <span class="led led-green" aria-hidden="true"></span>
-                <div class="lab-node-body">
-                  <strong>MISP</strong>
-                  <span class="mono">Threat Intelligence</span>
-                </div>
-              </div>
-              <div class="lab-node">
-                <span class="led led-green" aria-hidden="true"></span>
-                <div class="lab-node-body">
-                  <strong>Snort</strong>
-                  <span class="mono">IDS</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
+          </article>
         </div>
 
-        <p class="lab-note mono" data-reveal data-es="// Entorno aislado de laboratorio — sin exposición a redes productivas" data-en="// Isolated lab environment — no exposure to production networks">// Entorno aislado de laboratorio — sin exposición a redes productivas</p>
+        <p class="lab-note mono" data-reveal data-es="// Cada tarjeta representa un proyecto o línea de laboratorio independiente." data-en="// Each card represents a separate lab project or area of work.">// Cada tarjeta representa un proyecto o línea de laboratorio independiente.</p>
       </div>
     </section>
 
